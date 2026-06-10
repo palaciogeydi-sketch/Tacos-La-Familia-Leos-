@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tacos La Familia Leos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Oswald',sans-serif;
+background:#000;
+color:white;
+}
+
+.hero{
+text-align:center;
+padding:50px 20px;
+}
+
+.logo{
+width:220px;
+max-width:90%;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:3rem;
+letter-spacing:2px;
+}
+
+.hero p{
+color:#d4af37;
+font-size:1.2rem;
+}
+
+.menu{
+max-width:1200px;
+margin:auto;
+padding:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+border:2px solid #d4af37;
+border-radius:15px;
+padding:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(212,175,55,.4);
+}
+
+.card h2{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.card p{
+line-height:1.6;
+color:#ddd;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:40px;
+border-top:1px solid #333;
+}
+
+.contact{
+font-size:1.1rem;
+color:#d4af37;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<img src="logo.png" alt="Tacos La Familia Leos" class="logo">
+
+<h1>TACOS LA FAMILIA LEOS</h1>
+<p>Authentic Mexican Street Food</p>
+</section>
+
+<section class="menu">
+
+<div class="card">
+<h2>🌮 Tacos</h2>
+<p>Authentic street tacos with your choice of meat.</p>
+</div>
+
+<div class="card">
+<h2>🌯 Burritos</h2>
+<p>
+Rice, Beans, Cheese, Onion & Cilantro with your choice of meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🧀 Quesadillas</h2>
+<p>
+Grilled tortilla filled with Cheese and your choice of Meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🥓 Alambres</h2>
+<p>
+Plate with Bell Peppers, Onions, Cheese, Bacon and Tortillas with your choice of Meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🥪 Tortas</h2>
+<p>
+Bread, Mayo, Lettuce, Tomato, Avocado, Cheese and your choice of Meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🔥 Mulitas</h2>
+<p>
+Corn Tortilla with grilled Cheese and your choice of Meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🌟 Vampiros</h2>
+<p>
+Tostada-sized taco with melted Cheese and your choice of Meat.
+</p>
+</div>
+
+<div class="card">
+<h2>🥔 Papas Locas</h2>
+<p>
+Butter, Salt, Cheese, choice of Meat and Tortillas.
+</p>
+</div>
+
+</section>
+
+<footer>
+<h2>Tacos La Familia Leos</h2>
+<p class="contact">Tacos • Tortas • Burritos • Quesadillas</p>
+<br>
+<p>© 2026 Tacos La Familia Leos</p>
+</footer>
+
+</body>
+</html>
